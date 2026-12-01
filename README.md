@@ -1,30 +1,30 @@
-💰 Personal Expense & Monthly Budget Tracker
+Personal Expense & Monthly Budget Tracker
 
-A Python-based personal expense management system that helps users track monthly expenses, set budgets, monitor spending, and identify when their spending approaches or exceeds the monthly budget.
+A Python-based expense management system that helps users track monthly expenses, manage budgets, monitor spending, and identify when spending approaches or exceeds the monthly budget.
 
 📌 Project Overview
 
 The Personal Expense & Monthly Budget Tracker is a console-based application developed using Python, SQLite, and Pandas.
 
-The project stores expense and budget information in a SQLite database and provides automatic calculations for total expenses, remaining balance, budget utilization, and category-wise spending.
+The application stores budget and expense information in a SQLite database and automatically calculates total expenses, remaining balance, budget utilization, and category-wise spending.
 
-It also provides budget alerts when spending reaches 80% or more of the monthly budget and when the budget is exceeded.
+It also provides alerts when spending reaches 80% or more of the monthly budget and when the budget is exceeded.
 
 ✨ Key Features
 
-- 💰 Set and update monthly budgets
-- ➕ Add daily expenses
-- 📋 View monthly expense history
-- 🧮 Automatically calculate total expenses
-- 💵 Calculate remaining budget balance
-- 📊 Calculate budget utilization percentage
+- Set and update monthly budgets
+- Add and manage daily expenses
+- View monthly expense history
+- Automatically calculate total expenses
+- Calculate remaining budget balance
+- Calculate budget utilization percentage
 - ⚠️ Warning when 80% or more of the budget is used
 - 🚨 Alert when the monthly budget is exceeded
-- 🗂️ Category-wise expense analysis
-- 🗑️ Delete expense records
-- 📤 Export monthly expenses to CSV
-- 🗄️ Persistent data storage using SQLite
-- ✅ Input validation and exception handling
+- Category-wise spending analysis
+- Delete expense records
+- Export monthly expenses to CSV
+- Persistent data storage using SQLite
+- Input validation and exception handling
 
 🛠️ Technologies Used
 
@@ -35,7 +35,7 @@ It also provides budget alerts when spending reaches 80% or more of the monthly 
 
 🗄️ Database
 
-The project uses SQLite for persistent data storage.
+The application uses SQLite for persistent data storage.
 
 Budgets Table
 
@@ -57,7 +57,7 @@ Stores:
 
 🚦 Budget Monitoring
 
-The application automatically calculates how much of the monthly budget has been used.
+The application automatically calculates the percentage of the monthly budget that has been used.
 
 Budget Usage| Status
 Below 80%| ✅ Within Budget
@@ -66,19 +66,17 @@ Above 100%| 🚨 Budget Exceeded
 
 Example
 
-If the monthly budget is ₹10,000:
+For a monthly budget of ₹10,000:
 
-- Spending ₹6,000 → Within Budget
-- Spending ₹8,500 → Warning
-- Spending ₹11,000 → Budget Exceeded
+- Spending ₹6,000 → ✅ Within Budget
+- Spending ₹8,500 → ⚠️ Warning
+- Spending ₹11,000 → 🚨 Budget Exceeded
 
-When the budget is exceeded, the application also displays the amount by which the user has exceeded the budget.
+When the budget is exceeded, the application displays the amount by which the spending has exceeded the budget.
 
 📊 Category-wise Expense Analysis
 
-The application groups expenses by category and calculates the total spending for each category.
-
-Supported categories include:
+Expenses can be recorded under categories such as:
 
 - Food
 - Travel
@@ -89,32 +87,27 @@ Supported categories include:
 - Health
 - Other
 
-This helps users understand where most of their money is being spent.
+The application groups expenses by category and calculates the total spending for each category.
 
 📤 CSV Export
 
-Monthly expense records can be exported to a CSV file for:
-
-- Record keeping
-- Further analysis
-- Sharing
-- Opening in Microsoft Excel or other spreadsheet applications
+Monthly expense records can be exported to a CSV file for record keeping and further analysis using spreadsheet applications.
 
 ▶️ How to Run
 
 Google Colab
 
 1. Open "Expense_Budget_Tracker.ipynb" in Google Colab.
-2. Run the notebook cells.
-3. Enter the required month and year.
+2. Run the notebook.
+3. Select the required month and year.
 4. Set the monthly budget.
 5. Use the menu to add, view, analyze, delete, and export expenses.
 
 The SQLite database is automatically created when the notebook is executed.
 
-Local Environment
+Jupyter Notebook
 
-Clone or download the repository and open the notebook using Jupyter Notebook or JupyterLab.
+The same notebook can also be opened and executed using Jupyter Notebook or JupyterLab.
 
 Install Pandas if required:
 
@@ -136,7 +129,7 @@ Calculate Remaining Balance
         ↓
 Calculate Budget Usage
         ↓
-Generate Budget Warning / Alert
+Generate Warning / Alert
         ↓
 Analyze Category-wise Spending
         ↓
@@ -159,8 +152,6 @@ This project demonstrates practical implementation of:
 
 🔮 Future Enhancements
 
-Possible future improvements include:
-
 - Interactive graphical dashboard
 - Expense charts and visualizations
 - User authentication
@@ -179,4 +170,4 @@ B.Tech – Computer Science and Engineering
 
 📄 License
 
-This project is created for educational and portfolio purposes. 
+This project is created for educational and portfolio purposes.
